@@ -73,16 +73,6 @@ I'm an AI-focused engineer who enjoys taking ideas from model to product. I trai
 🥇 **First Prize, Huawei ICT Competition 2024–2025 (Northern Africa)**
 Ranked among the region's top digital talents, qualifying for the **Global Finals in Shenzhen, China**.
 
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gasse4&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gasse4&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
 ---
 
 ## Currently
