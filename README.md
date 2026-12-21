@@ -16,25 +16,25 @@ I'm an AI-focused engineer who enjoys taking ideas from model to product. I trai
 
 ## What I Work On
 
-### 🧠 Machine Learning & Deep Learning
+###  Machine Learning & Deep Learning
 - Supervised and unsupervised learning, feature engineering, model evaluation
 - Neural network architectures (CNNs and related deep learning models)
 - Experiment tracking, data preprocessing, and reproducible training pipelines
 
-### 👁️ Computer Vision
+###  Computer Vision
 - Image classification, object detection, and image preprocessing
 - Building CV pipelines with OpenCV
 - Turning trained models into usable applications
 
-### 🎨 Frontend Engineering
+###  Frontend Engineering
 - Responsive, accessible, performance-focused interfaces
 - Component-driven architecture with React, Astro, and modern JavaScript
 - Connecting ML models and APIs to clean, intuitive UIs
 
-### 🌐 Networking
+###  Networking
 - TCP/IP fundamentals, routing and switching concepts, and network troubleshooting
 
-### ⚙️ Automation & Tooling
+###  Automation & Tooling
 - Node.js and Python automation for workflow optimization
 - Cross-platform CLI tools with a focus on developer experience
 
